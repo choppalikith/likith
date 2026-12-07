@@ -1,0 +1,90 @@
+
+<html>
+<head>
+<title>Time Table</title>
+</head>
+<body>
+
+<h2 align="center">
+25-BATCH DCME 4-SEM TIME TABLE FROM 27-11-2026
+</h2>
+
+<table border="1" width="100%" cellspacing="0" cellpadding="8">
+
+<tr>
+<th>CM-2B</th>
+<th>8.30-9.20</th>
+<th>9.20-10.10</th>
+<th>10.30-11.20</th>
+<th>11.20-12.10</th>
+<th>12.10-1.00</th>
+<th>2.00-2.50</th>
+<th>2.50-3.40</th>
+<th>3.40-4.30</th>
+</tr>
+
+<tr>
+<th>MON</th>
+<td>ASSIGNMENTS</td>
+<td>SE</td>
+<td>WT</td>
+<td>SE</td>
+<td>CN & CS</td>
+<td>CO & MP</td>
+<td>WT</td>
+<td>T & P</td>
+</tr>
+
+<tr>
+<th>TUE</th>
+<td>CN & CS (RC)</td>
+<td colspan="4">WT / JAVA LAB (LAB-3 & 1)</td>
+<td>SE</td>
+<td>JAVA</td>
+<td>WT</td>
+</tr>
+
+<tr>
+<th>WED</th>
+<td>CO & MP (RC)</td>
+<td>JAVA</td>
+<td>SE</td>
+<td>CN & CS</td>
+<td>WT</td>
+<td>CN & CS</td>
+<td colspan="2">ACTIVITIES</td>
+</tr>
+
+<tr>
+<th>THU</th>
+<td>JAVA (RC)</td>
+<td colspan="4">JAVA / WT LAB (LAB-1 & 3)</td>
+<td>CO & MP</td>
+<td>CN & CS</td>
+<td>SE</td>
+</tr>
+
+<tr>
+<th>FRI</th>
+<td>WT (RC)</td>
+<td>WT</td>
+<td>JAVA</td>
+<td>CO & MP</td>
+<td>JAVA</td>
+<td colspan="3">CN & CS LAB (LAB-6)</td>
+</tr>
+
+<tr>
+<th>SAT</th>
+<td>SE (RC)</td>
+<td>JAVA</td>
+<td>CO & MP</td>
+<td>CO & MP</td>
+<td>CN & CS</td>
+<td colspan="3">CS LAB</td>
+</tr>
+
+</table>
+
+</body>
+</html>
