@@ -5,11 +5,11 @@
 </head>
 <body>
 
-<h2 align="center">
-25-BATCH DCME 4-SEM TIME TABLE FROM 27-11-2026
-</h2>
+<h1 align="center">
+25-BATCH DCME 4-SEM TIME TABLE
+</h1>
 
-<table border="1" width="100%" cellspacing="0" cellpadding="8">
+<table border="1">
 
 <tr>
 <th>CM-2B</th>
@@ -37,7 +37,7 @@
 
 <tr>
 <th>TUE</th>
-<td>CN & CS (RC)</td>
+<td>CN & CS</td>
 <td colspan="4">WT / JAVA LAB (LAB-3 & 1)</td>
 <td>SE</td>
 <td>JAVA</td>
@@ -46,7 +46,7 @@
 
 <tr>
 <th>WED</th>
-<td>CO & MP (RC)</td>
+<td>CO & MP</td>
 <td>JAVA</td>
 <td>SE</td>
 <td>CN & CS</td>
@@ -57,7 +57,7 @@
 
 <tr>
 <th>THU</th>
-<td>JAVA (RC)</td>
+<td>JAVA</td>
 <td colspan="4">JAVA / WT LAB (LAB-1 & 3)</td>
 <td>CO & MP</td>
 <td>CN & CS</td>
@@ -66,7 +66,7 @@
 
 <tr>
 <th>FRI</th>
-<td>WT (RC)</td>
+<td>WT</td>
 <td>WT</td>
 <td>JAVA</td>
 <td>CO & MP</td>
@@ -76,7 +76,7 @@
 
 <tr>
 <th>SAT</th>
-<td>SE (RC)</td>
+<td>SE</td>
 <td>JAVA</td>
 <td>CO & MP</td>
 <td>CO & MP</td>
